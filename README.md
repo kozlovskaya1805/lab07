@@ -25,3 +25,7 @@ git clone https://github.com/kozlovskaya1805/lab07.git
 cd lab07
 git log --oneline
 ```
+
+## Лицензия
+
+Проект распространяется под лицензией **MIT License** (вариант 15). Полный текст условий доступен в файле [LICENSE.md](LICENSE.md).
